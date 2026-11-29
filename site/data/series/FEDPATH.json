@@ -16,11 +16,11 @@
   "status": "ok",
   "observation_count": 4,
   "latest_date": "2026-11-27",
-  "fetched_at": "2026-11-28T20:56:20Z",
+  "fetched_at": "2026-11-29T21:18:48Z",
   "observations": [
     [
       "2026-11-27",
-      3.8775
+      3.88
     ],
     [
       "2026-11-27",
@@ -40,10 +40,10 @@
     {
       "symbol": "ZQX26.CBT",
       "label": "Nov 2026",
-      "price": 96.1225,
-      "implied": 3.8775,
+      "price": 96.12,
+      "implied": 3.88,
       "as_of": "2026-11-27",
-      "versus_dff": -0.0025
+      "versus_dff": 0.0
     },
     {
       "symbol": "ZQZ26.CBT",
