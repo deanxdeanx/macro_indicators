@@ -14,9 +14,9 @@
   "group": "markets",
   "file": "series/CL-F.json",
   "status": "ok",
-  "observation_count": 1738,
-  "latest_date": "2026-11-27",
-  "fetched_at": "2026-11-29T21:18:48Z",
+  "observation_count": 1740,
+  "latest_date": "2026-12-01",
+  "fetched_at": "2026-12-01T03:54:02Z",
   "observations": [
     [
       "2020-01-02",
@@ -6969,6 +6969,14 @@
     [
       "2026-11-27",
       83.080002
+    ],
+    [
+      "2026-11-30",
+      82.400002
+    ],
+    [
+      "2026-12-01",
+      83.970001
     ]
   ]
 }
