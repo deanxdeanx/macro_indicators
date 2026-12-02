@@ -10,23 +10,19 @@
   "group": "semis",
   "file": "semis/NVDA.json",
   "visible": true,
-  "market_cap": 3676455073547.36,
+  "market_cap": 3775746955871.58,
   "shares": 24100000000.0,
   "ordinary_per_share": 1,
   "eps_concept": "EarningsPerShareDiluted",
   "eps_unit": "USD/shares",
   "eps_basis": "quarterly TTM diluted EPS, split-adjusted to the current share count",
   "description": "quarterly TTM diluted EPS, split-adjusted to the current share count",
-  "price": 152.55,
-  "pe": 19.2857,
+  "price": 156.67,
+  "pe": 19.8066,
   "median_pe": 50.9645,
-  "pe_percentile": 1.7,
-  "latest_date": "2026-11-30",
+  "pe_percentile": 2.5,
+  "latest_date": "2026-12-01",
   "observations": [
-    [
-      "2016-11-30",
-      2.305
-    ],
     [
       "2016-12-30",
       2.6685
@@ -506,13 +502,13 @@
     [
       "2026-11-30",
       152.55
+    ],
+    [
+      "2026-12-01",
+      156.67
     ]
   ],
   "pe_observations": [
-    [
-      "2016-11-30",
-      47.5258
-    ],
     [
       "2016-12-30",
       55.0206
@@ -992,9 +988,13 @@
     [
       "2026-11-30",
       19.2857
+    ],
+    [
+      "2026-12-01",
+      19.8066
     ]
   ],
   "observation_count": 121,
   "status": "ok",
-  "fetched_at": "2026-12-01T03:54:02Z"
+  "fetched_at": "2026-12-02T11:49:55Z"
 }

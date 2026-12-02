@@ -14,9 +14,9 @@
   "group": "macro",
   "file": "series/SOFRIORB.json",
   "status": "ok",
-  "observation_count": 985,
-  "latest_date": "2026-11-27",
-  "fetched_at": "2026-12-01T03:54:02Z",
+  "observation_count": 986,
+  "latest_date": "2026-11-30",
+  "fetched_at": "2026-12-02T11:49:55Z",
   "observations": [
     [
       "2022-12-15",
@@ -3957,6 +3957,10 @@
     [
       "2026-11-27",
       0.08
+    ],
+    [
+      "2026-11-30",
+      0.13
     ]
   ]
 }

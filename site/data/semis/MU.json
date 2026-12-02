@@ -10,23 +10,19 @@
   "group": "semis",
   "file": "semis/MU.json",
   "visible": true,
-  "market_cap": 781202495817.89,
+  "market_cap": 827726612770.81,
   "shares": 1131423212.0,
   "ordinary_per_share": 1,
   "eps_concept": "EarningsPerShareDiluted",
   "eps_unit": "USD/shares",
   "eps_basis": "quarterly TTM diluted EPS, split-adjusted to the current share count",
   "description": "quarterly TTM diluted EPS, split-adjusted to the current share count",
-  "price": 690.46,
-  "pe": 9.2891,
-  "median_pe": 15.9509,
-  "pe_percentile": 34.0,
-  "latest_date": "2026-11-30",
+  "price": 731.58,
+  "pe": 9.8423,
+  "median_pe": 15.8154,
+  "pe_percentile": 36.5,
+  "latest_date": "2026-12-01",
   "observations": [
-    [
-      "2016-11-30",
-      19.53
-    ],
     [
       "2016-12-30",
       21.92
@@ -506,6 +502,10 @@
     [
       "2026-11-30",
       690.46
+    ],
+    [
+      "2026-12-01",
+      731.58
     ]
   ],
   "pe_observations": [
@@ -920,9 +920,13 @@
     [
       "2026-11-30",
       9.2891
+    ],
+    [
+      "2026-12-01",
+      9.8423
     ]
   ],
   "observation_count": 121,
   "status": "ok",
-  "fetched_at": "2026-12-01T03:54:02Z"
+  "fetched_at": "2026-12-02T11:49:55Z"
 }
