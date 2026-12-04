@@ -14,9 +14,9 @@
   "group": "macro",
   "file": "series/IC4WSA.json",
   "status": "ok",
-  "observation_count": 360,
-  "latest_date": "2026-11-21",
-  "fetched_at": "2026-11-26T22:22:19Z",
+  "observation_count": 361,
+  "latest_date": "2026-11-28",
+  "fetched_at": "2026-12-04T21:29:57Z",
   "observations": [
     [
       "2020-01-04",
@@ -1456,7 +1456,11 @@
     ],
     [
       "2026-11-21",
-      199984.5
+      198872.25
+    ],
+    [
+      "2026-11-28",
+      199886.75
     ]
   ]
 }

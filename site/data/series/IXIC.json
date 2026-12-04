@@ -14,9 +14,9 @@
   "group": "markets",
   "file": "series/IXIC.json",
   "status": "ok",
-  "observation_count": 1740,
-  "latest_date": "2026-12-03",
-  "fetched_at": "2026-12-03T15:53:40Z",
+  "observation_count": 1741,
+  "latest_date": "2026-12-04",
+  "fetched_at": "2026-12-04T21:29:57Z",
   "observations": [
     [
       "2020-01-02",
@@ -6976,7 +6976,11 @@
     ],
     [
       "2026-12-03",
-      24691.167969
+      24773.019531
+    ],
+    [
+      "2026-12-04",
+      24186.779297
     ]
   ]
 }

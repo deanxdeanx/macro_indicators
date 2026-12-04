@@ -14,9 +14,9 @@
   "group": "macro",
   "file": "series/EUR10Y.json",
   "status": "ok",
-  "observation_count": 1770,
-  "latest_date": "2026-12-02",
-  "fetched_at": "2026-12-03T15:53:40Z",
+  "observation_count": 1771,
+  "latest_date": "2026-12-03",
+  "fetched_at": "2026-12-04T21:29:57Z",
   "observations": [
     [
       "2020-01-02",
@@ -7097,6 +7097,10 @@
     [
       "2026-12-02",
       3.347779
+    ],
+    [
+      "2026-12-03",
+      3.308939
     ]
   ]
 }
