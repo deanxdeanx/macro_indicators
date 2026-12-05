@@ -14,9 +14,9 @@
   "group": "markets",
   "file": "series/BTC-USD.json",
   "status": "ok",
-  "observation_count": 2530,
-  "latest_date": "2026-12-04",
-  "fetched_at": "2026-12-04T21:29:57Z",
+  "observation_count": 2531,
+  "latest_date": "2026-12-05",
+  "fetched_at": "2026-12-05T21:17:38Z",
   "observations": [
     [
       "2020-01-01",
@@ -10136,7 +10136,11 @@
     ],
     [
       "2026-12-04",
-      47818.378906
+      45358.289062
+    ],
+    [
+      "2026-12-05",
+      43353.730469
     ]
   ]
 }
