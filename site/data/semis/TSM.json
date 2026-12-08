@@ -10,18 +10,18 @@
   "group": "semis",
   "file": "semis/TSM.json",
   "visible": true,
-  "market_cap": 1858895241707.87,
+  "market_cap": 1767560808039.53,
   "shares": 25932524521.0,
   "ordinary_per_share": 5,
   "eps_concept": "DilutedEarningsLossPerShare",
   "eps_unit": "USD/shares",
   "eps_basis": "annual diluted EPS carried forward; this filer does not report a quarterly EPS series",
   "description": "annual diluted EPS carried forward; this filer does not report a quarterly EPS series One US share is 5 ordinary shares; EPS and the share count use that ratio.",
-  "price": 358.41,
-  "pe": 52.7074,
+  "price": 340.8,
+  "pe": 50.1176,
   "median_pe": 24.9718,
   "pe_percentile": 91.7,
-  "latest_date": "2026-12-04",
+  "latest_date": "2026-12-07",
   "observations": [
     [
       "2016-12-30",
@@ -504,8 +504,8 @@
       365.37
     ],
     [
-      "2026-12-04",
-      358.41
+      "2026-12-07",
+      340.8
     ]
   ],
   "pe_observations": [
@@ -938,11 +938,11 @@
       53.7309
     ],
     [
-      "2026-12-04",
-      52.7074
+      "2026-12-07",
+      50.1176
     ]
   ],
   "observation_count": 121,
   "status": "ok",
-  "fetched_at": "2026-12-06T21:18:28Z"
+  "fetched_at": "2026-12-08T02:59:33Z"
 }
