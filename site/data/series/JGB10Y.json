@@ -14,9 +14,9 @@
   "group": "macro",
   "file": "series/JGB10Y.json",
   "status": "ok",
-  "observation_count": 1691,
-  "latest_date": "2026-12-07",
-  "fetched_at": "2026-12-08T02:59:33Z",
+  "observation_count": 1692,
+  "latest_date": "2026-12-08",
+  "fetched_at": "2026-12-09T00:07:01Z",
   "observations": [
     [
       "2020-01-06",
@@ -6781,6 +6781,10 @@
     [
       "2026-12-07",
       2.771
+    ],
+    [
+      "2026-12-08",
+      2.72
     ]
   ]
 }
