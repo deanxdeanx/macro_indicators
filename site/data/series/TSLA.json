@@ -14,9 +14,9 @@
   "group": "companies",
   "file": "series/TSLA.json",
   "status": "ok",
-  "observation_count": 1743,
-  "latest_date": "2026-12-08",
-  "fetched_at": "2026-12-09T00:07:01Z",
+  "observation_count": 1744,
+  "latest_date": "2026-12-09",
+  "fetched_at": "2026-12-10T04:10:53Z",
   "observations": [
     [
       "2020-01-02",
@@ -6989,6 +6989,10 @@
     [
       "2026-12-08",
       364.700012
+    ],
+    [
+      "2026-12-09",
+      349.019989
     ]
   ]
 }
