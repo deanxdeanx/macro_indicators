@@ -14,9 +14,9 @@
   "group": "macro",
   "file": "series/CPIAUCSL.json",
   "status": "ok",
-  "observation_count": 69,
-  "latest_date": "2026-10-01",
-  "fetched_at": "2026-11-17T21:47:05Z",
+  "observation_count": 70,
+  "latest_date": "2026-11-01",
+  "fetched_at": "2026-12-11T06:37:44Z",
   "observations": [
     [
       "2021-01-01",
@@ -293,6 +293,10 @@
     [
       "2026-10-01",
       4.080556
+    ],
+    [
+      "2026-11-01",
+      3.732507
     ]
   ]
 }
