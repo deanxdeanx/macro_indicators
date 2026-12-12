@@ -14,9 +14,9 @@
   "group": "markets",
   "file": "series/VIX.json",
   "status": "ok",
-  "observation_count": 1748,
-  "latest_date": "2026-12-10",
-  "fetched_at": "2026-12-11T06:37:44Z",
+  "observation_count": 1749,
+  "latest_date": "2026-12-11",
+  "fetched_at": "2026-12-12T06:34:36Z",
   "observations": [
     [
       "2020-01-02",
@@ -7009,6 +7009,10 @@
     [
       "2026-12-10",
       26.23
+    ],
+    [
+      "2026-12-11",
+      23.25
     ]
   ]
 }

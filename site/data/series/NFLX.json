@@ -14,9 +14,9 @@
   "group": "companies",
   "file": "series/NFLX.json",
   "status": "ok",
-  "observation_count": 1745,
-  "latest_date": "2026-12-10",
-  "fetched_at": "2026-12-11T06:37:44Z",
+  "observation_count": 1746,
+  "latest_date": "2026-12-11",
+  "fetched_at": "2026-12-12T06:34:36Z",
   "observations": [
     [
       "2020-01-02",
@@ -6997,6 +6997,10 @@
     [
       "2026-12-10",
       59.990002
+    ],
+    [
+      "2026-12-11",
+      61.889999
     ]
   ]
 }
