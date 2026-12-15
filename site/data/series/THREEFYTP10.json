@@ -14,9 +14,9 @@
   "group": "macro",
   "file": "series/THREEFYTP10.json",
   "status": "ok",
-  "observation_count": 1736,
-  "latest_date": "2026-12-10",
-  "fetched_at": "2026-12-12T06:34:36Z",
+  "observation_count": 1737,
+  "latest_date": "2026-12-11",
+  "fetched_at": "2026-12-15T10:50:39Z",
   "observations": [
     [
       "2020-01-02",
@@ -6961,6 +6961,10 @@
     [
       "2026-12-10",
       0.596186
+    ],
+    [
+      "2026-12-11",
+      0.558075
     ]
   ]
 }
