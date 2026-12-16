@@ -16,7 +16,7 @@
   "status": "ok",
   "observation_count": 4,
   "latest_date": "2026-12-16",
-  "fetched_at": "2026-12-16T06:34:34Z",
+  "fetched_at": "2026-12-16T21:45:54Z",
   "observations": [
     [
       "2026-12-16",
@@ -32,7 +32,7 @@
     ],
     [
       "2026-12-16",
-      4.42
+      4.425
     ]
   ],
   "display": "fedpath",
@@ -64,10 +64,10 @@
     {
       "symbol": "ZQH27.CBT",
       "label": "Mar 2027",
-      "price": 95.58,
-      "implied": 4.42,
+      "price": 95.575,
+      "implied": 4.425,
       "as_of": "2026-12-16",
-      "versus_dff": 0.28
+      "versus_dff": 0.285
     }
   ],
   "effective_rate": 4.14

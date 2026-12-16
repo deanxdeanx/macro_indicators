@@ -14,9 +14,9 @@
   "group": "macro",
   "file": "series/T10Y2Y.json",
   "status": "ok",
-  "observation_count": 1739,
-  "latest_date": "2026-12-15",
-  "fetched_at": "2026-12-16T06:34:34Z",
+  "observation_count": 1740,
+  "latest_date": "2026-12-16",
+  "fetched_at": "2026-12-16T21:45:54Z",
   "observations": [
     [
       "2020-01-02",
@@ -6973,6 +6973,10 @@
     [
       "2026-12-15",
       0.17
+    ],
+    [
+      "2026-12-16",
+      0.19
     ]
   ]
 }
