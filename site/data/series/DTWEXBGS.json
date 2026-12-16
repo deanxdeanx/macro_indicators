@@ -15,8 +15,8 @@
   "file": "series/DTWEXBGS.json",
   "status": "ok",
   "observation_count": 1750,
-  "latest_date": "2026-12-15",
-  "fetched_at": "2026-12-15T10:50:39Z",
+  "latest_date": "2026-12-16",
+  "fetched_at": "2026-12-16T06:34:34Z",
   "observations": [
     [
       "2020-01-02",
@@ -7015,8 +7015,8 @@
       105.919998
     ],
     [
-      "2026-12-15",
-      105.972
+      "2026-12-16",
+      106.028999
     ]
   ]
 }
