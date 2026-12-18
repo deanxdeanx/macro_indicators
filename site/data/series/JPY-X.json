@@ -14,9 +14,9 @@
   "group": "macro",
   "file": "series/JPY-X.json",
   "status": "ok",
-  "observation_count": 1812,
-  "latest_date": "2026-12-17",
-  "fetched_at": "2026-12-17T18:27:20Z",
+  "observation_count": 1813,
+  "latest_date": "2026-12-18",
+  "fetched_at": "2026-12-18T18:08:38Z",
   "observations": [
     [
       "2020-01-01",
@@ -7264,7 +7264,11 @@
     ],
     [
       "2026-12-17",
-      161.511993
+      162.143997
+    ],
+    [
+      "2026-12-18",
+      161.591003
     ]
   ]
 }

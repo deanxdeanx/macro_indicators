@@ -10,18 +10,18 @@
   "group": "semis",
   "file": "semis/TXN.json",
   "visible": true,
-  "market_cap": 262736377844.04,
+  "market_cap": 272002022233.59,
   "shares": 913770316.0,
   "ordinary_per_share": 1,
   "eps_concept": "EarningsPerShareDiluted",
   "eps_unit": "USD/shares",
   "eps_basis": "quarterly TTM diluted EPS, split-adjusted to the current share count",
   "description": "quarterly TTM diluted EPS, split-adjusted to the current share count",
-  "price": 287.53,
-  "pe": 37.2448,
+  "price": 297.67,
+  "pe": 38.5583,
   "median_pe": 24.0668,
-  "pe_percentile": 89.3,
-  "latest_date": "2026-12-17",
+  "pe_percentile": 93.4,
+  "latest_date": "2026-12-18",
   "observations": [
     [
       "2016-12-30",
@@ -504,8 +504,8 @@
       284.44
     ],
     [
-      "2026-12-17",
-      287.53
+      "2026-12-18",
+      297.67
     ]
   ],
   "pe_observations": [
@@ -990,11 +990,11 @@
       36.8446
     ],
     [
-      "2026-12-17",
-      37.2448
+      "2026-12-18",
+      38.5583
     ]
   ],
   "observation_count": 121,
   "status": "ok",
-  "fetched_at": "2026-12-17T18:27:20Z"
+  "fetched_at": "2026-12-18T18:08:38Z"
 }
