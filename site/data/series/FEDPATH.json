@@ -16,7 +16,7 @@
   "status": "ok",
   "observation_count": 4,
   "latest_date": "2026-12-18",
-  "fetched_at": "2026-12-18T18:08:38Z",
+  "fetched_at": "2026-12-19T17:38:56Z",
   "observations": [
     [
       "2026-12-18",
@@ -24,7 +24,7 @@
     ],
     [
       "2026-12-18",
-      4.17
+      4.165
     ],
     [
       "2026-12-18",
@@ -48,10 +48,10 @@
     {
       "symbol": "ZQF27.CBT",
       "label": "Jan 2027",
-      "price": 95.83,
-      "implied": 4.17,
+      "price": 95.835,
+      "implied": 4.165,
       "as_of": "2026-12-18",
-      "versus_dff": 0.03
+      "versus_dff": 0.025
     },
     {
       "symbol": "ZQG27.CBT",

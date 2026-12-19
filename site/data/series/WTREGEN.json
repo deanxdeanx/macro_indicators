@@ -14,9 +14,9 @@
   "group": "macro",
   "file": "series/WTREGEN.json",
   "status": "ok",
-  "observation_count": 1293,
-  "latest_date": "2026-12-16",
-  "fetched_at": "2026-12-18T18:08:38Z",
+  "observation_count": 1294,
+  "latest_date": "2026-12-17",
+  "fetched_at": "2026-12-19T17:38:56Z",
   "observations": [
     [
       "2020-01-01",
@@ -5189,6 +5189,10 @@
     [
       "2026-12-16",
       924.399
+    ],
+    [
+      "2026-12-17",
+      902.93
     ]
   ]
 }

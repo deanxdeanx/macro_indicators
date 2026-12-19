@@ -14,9 +14,9 @@
   "group": "macro",
   "file": "series/DGS2.json",
   "status": "ok",
-  "observation_count": 1741,
-  "latest_date": "2026-12-17",
-  "fetched_at": "2026-12-18T18:08:38Z",
+  "observation_count": 1742,
+  "latest_date": "2026-12-18",
+  "fetched_at": "2026-12-19T17:38:56Z",
   "observations": [
     [
       "2020-01-02",
@@ -6980,6 +6980,10 @@
     ],
     [
       "2026-12-17",
+      4.81
+    ],
+    [
+      "2026-12-18",
       4.81
     ]
   ]
