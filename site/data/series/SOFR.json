@@ -14,9 +14,9 @@
   "group": "macro",
   "file": "series/SOFR.json",
   "status": "ok",
-  "observation_count": 1738,
-  "latest_date": "2026-12-17",
-  "fetched_at": "2026-12-20T17:47:22Z",
+  "observation_count": 1739,
+  "latest_date": "2026-12-18",
+  "fetched_at": "2026-12-21T21:41:16Z",
   "observations": [
     [
       "2020-01-02",
@@ -6969,6 +6969,10 @@
     [
       "2026-12-17",
       4.17
+    ],
+    [
+      "2026-12-18",
+      4.18
     ]
   ]
 }

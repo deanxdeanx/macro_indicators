@@ -14,9 +14,9 @@
   "group": "macro",
   "file": "series/IORB.json",
   "status": "ok",
-  "observation_count": 1047,
-  "latest_date": "2026-12-18",
-  "fetched_at": "2026-12-18T18:08:38Z",
+  "observation_count": 1048,
+  "latest_date": "2026-12-21",
+  "fetched_at": "2026-12-21T21:41:16Z",
   "observations": [
     [
       "2022-12-15",
@@ -4204,6 +4204,10 @@
     ],
     [
       "2026-12-18",
+      3.9
+    ],
+    [
+      "2026-12-21",
       3.9
     ]
   ]
