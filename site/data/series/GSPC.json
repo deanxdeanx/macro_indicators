@@ -14,9 +14,9 @@
   "group": "markets",
   "file": "series/GSPC.json",
   "status": "ok",
-  "observation_count": 1752,
-  "latest_date": "2026-12-21",
-  "fetched_at": "2026-12-21T21:41:16Z",
+  "observation_count": 1753,
+  "latest_date": "2026-12-22",
+  "fetched_at": "2026-12-22T19:55:36Z",
   "observations": [
     [
       "2020-01-02",
@@ -7025,6 +7025,10 @@
     [
       "2026-12-21",
       7349.160156
+    ],
+    [
+      "2026-12-22",
+      7303.560059
     ]
   ]
 }
