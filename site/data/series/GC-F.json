@@ -14,9 +14,9 @@
   "group": "markets",
   "file": "series/GC-F.json",
   "status": "ok",
-  "observation_count": 1756,
-  "latest_date": "2026-12-22",
-  "fetched_at": "2026-12-22T19:55:36Z",
+  "observation_count": 1757,
+  "latest_date": "2026-12-23",
+  "fetched_at": "2026-12-23T19:36:52Z",
   "observations": [
     [
       "2020-01-02",
@@ -7040,7 +7040,11 @@
     ],
     [
       "2026-12-22",
-      3613.399902
+      3607.300049
+    ],
+    [
+      "2026-12-23",
+      3621.100098
     ]
   ]
 }
