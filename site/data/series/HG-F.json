@@ -14,9 +14,9 @@
   "group": "markets",
   "file": "series/HG-F.json",
   "status": "ok",
-  "observation_count": 1757,
-  "latest_date": "2026-12-23",
-  "fetched_at": "2026-12-23T19:36:52Z",
+  "observation_count": 1758,
+  "latest_date": "2026-12-24",
+  "fetched_at": "2026-12-24T19:32:28Z",
   "observations": [
     [
       "2020-01-02",
@@ -7044,7 +7044,11 @@
     ],
     [
       "2026-12-23",
-      5.4745
+      5.411
+    ],
+    [
+      "2026-12-24",
+      5.5135
     ]
   ]
 }

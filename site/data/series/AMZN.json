@@ -14,9 +14,9 @@
   "group": "companies",
   "file": "series/AMZN.json",
   "status": "ok",
-  "observation_count": 1753,
-  "latest_date": "2026-12-23",
-  "fetched_at": "2026-12-23T19:36:52Z",
+  "observation_count": 1755,
+  "latest_date": "2026-12-24",
+  "fetched_at": "2026-12-24T19:32:28Z",
   "observations": [
     [
       "2020-01-02",
@@ -7027,8 +7027,16 @@
       269.619995
     ],
     [
+      "2026-12-22",
+      272.829987
+    ],
+    [
       "2026-12-23",
-      272.299988
+      273.23999
+    ],
+    [
+      "2026-12-24",
+      274.209991
     ]
   ]
 }
