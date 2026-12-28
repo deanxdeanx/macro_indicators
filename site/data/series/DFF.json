@@ -14,9 +14,9 @@
   "group": "macro",
   "file": "series/DFF.json",
   "status": "ok",
-  "observation_count": 1752,
-  "latest_date": "2026-12-23",
-  "fetched_at": "2026-12-27T18:29:16Z",
+  "observation_count": 1753,
+  "latest_date": "2026-12-24",
+  "fetched_at": "2026-12-28T23:23:33Z",
   "observations": [
     [
       "2020-01-02",
@@ -7024,6 +7024,10 @@
     ],
     [
       "2026-12-23",
+      4.14
+    ],
+    [
+      "2026-12-24",
       4.14
     ]
   ]
