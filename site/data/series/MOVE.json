@@ -14,9 +14,9 @@
   "group": "markets",
   "file": "series/MOVE.json",
   "status": "ok",
-  "observation_count": 1743,
-  "latest_date": "2026-12-28",
-  "fetched_at": "2026-12-28T23:23:33Z",
+  "observation_count": 1744,
+  "latest_date": "2026-12-29",
+  "fetched_at": "2026-12-29T20:47:48Z",
   "observations": [
     [
       "2020-01-02",
@@ -6988,7 +6988,11 @@
     ],
     [
       "2026-12-28",
-      88.688004
+      88.690002
+    ],
+    [
+      "2026-12-29",
+      89.140602
     ]
   ]
 }

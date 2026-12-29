@@ -10,18 +10,18 @@
   "group": "semis",
   "file": "semis/LRCX.json",
   "visible": true,
-  "market_cap": 232258354880.8,
+  "market_cap": 226374770144.87,
   "shares": 1249171000.0,
   "ordinary_per_share": 1,
   "eps_concept": "EarningsPerShareDiluted",
   "eps_unit": "USD/shares",
   "eps_basis": "quarterly TTM diluted EPS, split-adjusted to the current share count",
   "description": "quarterly TTM diluted EPS, split-adjusted to the current share count",
-  "price": 185.93,
-  "pe": 27.7094,
+  "price": 181.22,
+  "pe": 27.0075,
   "median_pe": 20.6583,
-  "pe_percentile": 79.3,
-  "latest_date": "2026-12-28",
+  "pe_percentile": 78.5,
+  "latest_date": "2026-12-29",
   "observations": [
     [
       "2016-12-30",
@@ -504,8 +504,8 @@
       198.08
     ],
     [
-      "2026-12-28",
-      185.93
+      "2026-12-29",
+      181.22
     ]
   ],
   "pe_observations": [
@@ -990,11 +990,11 @@
       29.5201
     ],
     [
-      "2026-12-28",
-      27.7094
+      "2026-12-29",
+      27.0075
     ]
   ],
   "observation_count": 121,
   "status": "ok",
-  "fetched_at": "2026-12-28T23:23:33Z"
+  "fetched_at": "2026-12-29T20:47:48Z"
 }
