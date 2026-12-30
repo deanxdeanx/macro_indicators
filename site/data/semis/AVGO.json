@@ -10,18 +10,18 @@
   "group": "semis",
   "file": "semis/AVGO.json",
   "visible": true,
-  "market_cap": 1903926941626.27,
+  "market_cap": 1885245520002.87,
   "shares": 4783976303.0,
   "ordinary_per_share": 1,
   "eps_concept": "EarningsPerShareDiluted",
   "eps_unit": "USD/shares",
   "eps_basis": "quarterly TTM diluted EPS, split-adjusted to the current share count",
   "description": "quarterly TTM diluted EPS, split-adjusted to the current share count",
-  "price": 397.98,
-  "pe": 42.7476,
+  "price": 394.075,
+  "pe": 42.3281,
   "median_pe": 44.3607,
   "pe_percentile": 48.6,
-  "latest_date": "2026-12-29",
+  "latest_date": "2026-12-30",
   "observations": [
     [
       "2016-12-30",
@@ -504,8 +504,8 @@
       324.3
     ],
     [
-      "2026-12-29",
-      397.98
+      "2026-12-30",
+      394.075
     ]
   ],
   "pe_observations": [
@@ -950,11 +950,11 @@
       34.8335
     ],
     [
-      "2026-12-29",
-      42.7476
+      "2026-12-30",
+      42.3281
     ]
   ],
   "observation_count": 121,
   "status": "ok",
-  "fetched_at": "2026-12-29T20:47:48Z"
+  "fetched_at": "2026-12-30T20:15:59Z"
 }

@@ -14,9 +14,9 @@
   "group": "macro",
   "file": "series/RRPONTSYD.json",
   "status": "ok",
-  "observation_count": 1745,
-  "latest_date": "2026-12-29",
-  "fetched_at": "2026-12-29T20:47:48Z",
+  "observation_count": 1746,
+  "latest_date": "2026-12-30",
+  "fetched_at": "2026-12-30T20:15:59Z",
   "observations": [
     [
       "2020-01-02",
@@ -5168,7 +5168,7 @@
     ],
     [
       "2025-02-27",
-      180.24
+      182.044
     ],
     [
       "2025-02-28",
@@ -6997,6 +6997,10 @@
     [
       "2026-12-29",
       0.725
+    ],
+    [
+      "2026-12-30",
+      0.6
     ]
   ]
 }
