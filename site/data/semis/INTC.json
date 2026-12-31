@@ -10,23 +10,19 @@
   "group": "semis",
   "file": "semis/INTC.json",
   "visible": true,
-  "market_cap": 300164616889.95,
+  "market_cap": 295088802433.01,
   "shares": 5315000000.0,
   "ordinary_per_share": 1,
   "eps_concept": "EarningsPerShareDiluted",
   "eps_unit": "USD/shares",
   "eps_basis": "quarterly TTM diluted EPS, split-adjusted to the current share count",
   "description": "quarterly TTM diluted EPS, split-adjusted to the current share count Current P/E is blank because trailing EPS is negative or missing.",
-  "price": 56.475,
+  "price": 55.52,
   "pe": null,
   "median_pe": null,
   "pe_percentile": null,
-  "latest_date": "2026-12-30",
+  "latest_date": "2026-12-31",
   "observations": [
-    [
-      "2016-12-30",
-      36.27
-    ],
     [
       "2017-01-31",
       36.82
@@ -504,15 +500,11 @@
       59.2
     ],
     [
-      "2026-12-30",
-      56.475
+      "2026-12-31",
+      55.52
     ]
   ],
   "pe_observations": [
-    [
-      "2016-12-30",
-      17.1896
-    ],
     [
       "2017-01-31",
       17.3679
@@ -858,7 +850,7 @@
       4056.0001
     ]
   ],
-  "observation_count": 121,
+  "observation_count": 120,
   "status": "ok",
-  "fetched_at": "2026-12-30T20:15:59Z"
+  "fetched_at": "2026-12-31T20:33:15Z"
 }

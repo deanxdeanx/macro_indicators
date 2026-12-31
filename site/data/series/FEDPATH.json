@@ -15,24 +15,24 @@
   "file": "series/FEDPATH.json",
   "status": "ok",
   "observation_count": 4,
-  "latest_date": "2026-12-30",
-  "fetched_at": "2026-12-30T20:15:59Z",
+  "latest_date": "2026-12-31",
+  "fetched_at": "2026-12-31T20:33:15Z",
   "observations": [
     [
-      "2026-12-30",
+      "2026-12-31",
       4.0675
     ],
     [
-      "2026-12-30",
+      "2026-12-31",
       4.17
     ],
     [
-      "2026-12-30",
-      4.355
+      "2026-12-31",
+      4.36
     ],
     [
-      "2026-12-30",
-      4.435
+      "2026-12-31",
+      4.455
     ]
   ],
   "display": "fedpath",
@@ -42,7 +42,7 @@
       "label": "Dec 2026",
       "price": 95.9325,
       "implied": 4.0675,
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "versus_dff": -0.0725
     },
     {
@@ -50,24 +50,24 @@
       "label": "Jan 2027",
       "price": 95.83,
       "implied": 4.17,
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "versus_dff": 0.03
     },
     {
       "symbol": "ZQG27.CBT",
       "label": "Feb 2027",
-      "price": 95.645,
-      "implied": 4.355,
-      "as_of": "2026-12-30",
-      "versus_dff": 0.215
+      "price": 95.64,
+      "implied": 4.36,
+      "as_of": "2026-12-31",
+      "versus_dff": 0.22
     },
     {
       "symbol": "ZQH27.CBT",
       "label": "Mar 2027",
-      "price": 95.565,
-      "implied": 4.435,
-      "as_of": "2026-12-30",
-      "versus_dff": 0.295
+      "price": 95.545,
+      "implied": 4.455,
+      "as_of": "2026-12-31",
+      "versus_dff": 0.315
     }
   ],
   "effective_rate": 4.14

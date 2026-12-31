@@ -14,9 +14,9 @@
   "group": "macro",
   "file": "series/DTWEXBGS.json",
   "status": "ok",
-  "observation_count": 1760,
-  "latest_date": "2026-12-30",
-  "fetched_at": "2026-12-30T20:15:59Z",
+  "observation_count": 1761,
+  "latest_date": "2026-12-31",
+  "fetched_at": "2026-12-31T20:33:15Z",
   "observations": [
     [
       "2020-01-02",
@@ -7056,7 +7056,11 @@
     ],
     [
       "2026-12-30",
-      106.981003
+      107.0
+    ],
+    [
+      "2026-12-31",
+      107.482002
     ]
   ]
 }

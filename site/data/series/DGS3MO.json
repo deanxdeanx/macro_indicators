@@ -14,9 +14,9 @@
   "group": "macro",
   "file": "series/DGS3MO.json",
   "status": "ok",
-  "observation_count": 1749,
-  "latest_date": "2026-12-30",
-  "fetched_at": "2026-12-30T20:15:59Z",
+  "observation_count": 1750,
+  "latest_date": "2026-12-31",
+  "fetched_at": "2026-12-31T20:33:15Z",
   "observations": [
     [
       "2020-01-02",
@@ -7012,6 +7012,10 @@
     ],
     [
       "2026-12-30",
+      4.46
+    ],
+    [
+      "2026-12-31",
       4.46
     ]
   ]

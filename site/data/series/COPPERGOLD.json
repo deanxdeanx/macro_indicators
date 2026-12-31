@@ -14,9 +14,9 @@
   "group": "macro",
   "file": "series/COPPERGOLD.json",
   "status": "ok",
-  "observation_count": 1761,
-  "latest_date": "2026-12-30",
-  "fetched_at": "2026-12-30T20:15:59Z",
+  "observation_count": 1762,
+  "latest_date": "2026-12-31",
+  "fetched_at": "2026-12-31T20:33:15Z",
   "observations": [
     [
       "2020-01-02",
@@ -7060,7 +7060,11 @@
     ],
     [
       "2026-12-30",
-      1.550504
+      1.537384
+    ],
+    [
+      "2026-12-31",
+      1.682089
     ]
   ]
 }

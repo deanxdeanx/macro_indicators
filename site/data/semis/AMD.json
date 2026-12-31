@@ -10,23 +10,19 @@
   "group": "semis",
   "file": "semis/AMD.json",
   "visible": true,
-  "market_cap": 776786324254.88,
+  "market_cap": 764887483240.63,
   "shares": 1640087251.0,
   "ordinary_per_share": 1,
   "eps_concept": "EarningsPerShareDiluted",
   "eps_unit": "USD/shares",
   "eps_basis": "quarterly TTM diluted EPS, split-adjusted to the current share count",
   "description": "quarterly TTM diluted EPS, split-adjusted to the current share count",
-  "price": 473.625,
-  "pe": 102.962,
+  "price": 466.37,
+  "pe": 101.3848,
   "median_pe": 106.4625,
-  "pe_percentile": 49.0,
-  "latest_date": "2026-12-30",
+  "pe_percentile": 48.0,
+  "latest_date": "2026-12-31",
   "observations": [
-    [
-      "2016-12-30",
-      11.34
-    ],
     [
       "2017-01-31",
       10.37
@@ -504,8 +500,8 @@
       427.78
     ],
     [
-      "2026-12-30",
-      473.625
+      "2026-12-31",
+      466.37
     ]
   ],
   "pe_observations": [
@@ -914,11 +910,11 @@
       92.9957
     ],
     [
-      "2026-12-30",
-      102.962
+      "2026-12-31",
+      101.3848
     ]
   ],
-  "observation_count": 121,
+  "observation_count": 120,
   "status": "ok",
-  "fetched_at": "2026-12-30T20:15:59Z"
+  "fetched_at": "2026-12-31T20:33:15Z"
 }
