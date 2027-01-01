@@ -16,15 +16,11 @@
   "status": "ok",
   "observation_count": 4,
   "latest_date": "2026-12-31",
-  "fetched_at": "2026-12-31T20:33:15Z",
+  "fetched_at": "2027-01-01T20:52:45Z",
   "observations": [
     [
       "2026-12-31",
-      4.0675
-    ],
-    [
-      "2026-12-31",
-      4.17
+      4.165
     ],
     [
       "2026-12-31",
@@ -33,25 +29,21 @@
     [
       "2026-12-31",
       4.455
+    ],
+    [
+      "2026-12-31",
+      4.57
     ]
   ],
   "display": "fedpath",
   "contracts": [
     {
-      "symbol": "ZQZ26.CBT",
-      "label": "Dec 2026",
-      "price": 95.9325,
-      "implied": 4.0675,
-      "as_of": "2026-12-31",
-      "versus_dff": -0.0725
-    },
-    {
       "symbol": "ZQF27.CBT",
       "label": "Jan 2027",
-      "price": 95.83,
-      "implied": 4.17,
+      "price": 95.835,
+      "implied": 4.165,
       "as_of": "2026-12-31",
-      "versus_dff": 0.03
+      "versus_dff": 0.025
     },
     {
       "symbol": "ZQG27.CBT",
@@ -68,6 +60,14 @@
       "implied": 4.455,
       "as_of": "2026-12-31",
       "versus_dff": 0.315
+    },
+    {
+      "symbol": "ZQJ27.CBT",
+      "label": "Apr 2027",
+      "price": 95.43,
+      "implied": 4.57,
+      "as_of": "2026-12-31",
+      "versus_dff": 0.43
     }
   ],
   "effective_rate": 4.14
